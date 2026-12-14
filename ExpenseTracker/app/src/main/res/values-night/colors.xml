@@ -1,0 +1,14 @@
+<resources>
+    <color name="category_food_background">#FF294B35</color>
+    <color name="category_food_text">#FFB7F0C3</color>
+    <color name="category_travel_background">#FF263B59</color>
+    <color name="category_travel_text">#FFB4D4FF</color>
+    <color name="category_study_background">#FF44315A</color>
+    <color name="category_study_text">#FFE0C8FF</color>
+    <color name="category_entertainment_background">#FF5A302C</color>
+    <color name="category_entertainment_text">#FFFFC8BE</color>
+    <color name="category_bills_background">#FF51421F</color>
+    <color name="category_bills_text">#FFFFE09A</color>
+    <color name="category_other_background">#FF3B3E46</color>
+    <color name="category_other_text">#FFD6D9E1</color>
+</resources>

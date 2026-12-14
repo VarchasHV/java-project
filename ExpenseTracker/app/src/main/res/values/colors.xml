@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="category_food_background">#FFE5F4E9</color>
+    <color name="category_food_text">#FF195C31</color>
+    <color name="category_travel_background">#FFE2EEFF</color>
+    <color name="category_travel_text">#FF174A86</color>
+    <color name="category_study_background">#FFF0E6FF</color>
+    <color name="category_study_text">#FF583985</color>
+    <color name="category_entertainment_background">#FFFFE7E2</color>
+    <color name="category_entertainment_text">#FF873B32</color>
+    <color name="category_bills_background">#FFFFF1D6</color>
+    <color name="category_bills_text">#FF6B4E0C</color>
+    <color name="category_other_background">#FFE9EBF0</color>
+    <color name="category_other_text">#FF404653</color>
+</resources>

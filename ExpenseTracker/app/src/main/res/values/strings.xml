@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Expense Tracker</string>
+    <string name="main_title">My Expenses</string>
+    <string name="total_spent">Total spent</string>
+    <string name="add_expense">Add Expense</string>
+    <string name="summary">Summary</string>
+    <string name="sort_date_mode">Sort: Date (tap for amount)</string>
+    <string name="sort_amount_mode">Sort: Amount (tap for date)</string>
+    <string name="empty_expenses">No expenses yet</string>
+    <string name="empty_expenses_hint">Tap + to add your first expense</string>
+    <string name="delete">Delete</string>
+    <string name="date_not_selected">Choose a date</string>
+    <string name="expense_title_label">Title</string>
+    <string name="expense_amount_label">Amount</string>
+    <string name="expense_category_label">Category</string>
+    <string name="expense_date_label">Date</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="edit_expense_title">Edit Expense</string>
+    <string name="new_expense_title">Add Expense</string>
+    <string name="delete_expense_title">Delete expense</string>
+    <string name="delete_expense_message">Delete %1$s?</string>
+    <string name="delete_expense_accessibility">Delete expense</string>
+    <string name="expense_deleted">Expense deleted.</string>
+    <string name="expense_no_longer_exists">This expense no longer exists.</string>
+    <string name="expense_save_failed">Could not save the expense. Please try again.</string>
+    <string name="expense_delete_failed">Could not delete the expense. Please try again.</string>
+    <string name="expense_load_failed">Could not load expenses. Please try again.</string>
+    <string name="expense_not_found">This expense could not be found.</string>
+    <string name="grand_total_label">Grand total</string>
+    <string name="category_total_line">%1$s: %2$s</string>
+    <string name="category_breakdown">Spending by category</string>
+    <string name="summary_load_failed">Could not load the summary. Please try again.</string>
+    <string name="back">Back</string>
+</resources>
